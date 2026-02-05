@@ -1,0 +1,19 @@
+ORG 0000H
+
+MOV A, #09H
+MOV R0, #01H
+RL A
+ORL A, R0
+
+MOV B, A
+CLR A
+
+MOV A, #08H
+MOV R1, #01H
+RL A
+ORL A, R1
+XRL A, #40H
+
+END
+
+ 
