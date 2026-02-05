@@ -1,23 +1,18 @@
+
+;Direct addressing code
 ORG 0000H
 
-MOV 40H, #20H
+MOV A, #90H     ; Direct addressing
+MOV 50H, A     ; Store result
 
-MOV R0, 40H
-MOV A, R0
+END : SJMP END
 
-END
-
-
-
-
+;Indirect addressing code
 ORG 0000H
-
-MOV 40H, #20H
-MOV 20H, #10H
-
-MOV @R0, 40H
-MOV A, @R0
-
-END
-
-
+MOV R0, #60H    
+MOV A, #55H     
+MOV @R0, A      
+                
+MOV R1, #60H   
+MOV B, @R1      
+END : SJMP END
