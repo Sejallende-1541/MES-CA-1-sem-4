@@ -1,19 +1,11 @@
+; Q4: Soultion
+
 ORG 0000H
+CLR A           
+ORL A, #01H        ; A = 01H
+ORL A, #20H        ; A = 21H
+ORL A, #40H        ; A = 61H
 
-MOV A, #09H
-MOV R0, #01H
-RL A
-ORL A, R0
+ANL A, #7FH   
 
-MOV B, A
-CLR A
-
-MOV A, #08H
-MOV R1, #01H
-RL A
-ORL A, R1
-XRL A, #40H
-
-END
-
- 
+END: SJMP END
