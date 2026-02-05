@@ -1,0 +1,23 @@
+ORG 0000H
+
+MOV 40H, #20H
+
+MOV R0, 40H
+MOV A, R0
+
+END
+
+
+
+
+ORG 0000H
+
+MOV 40H, #20H
+MOV 20H, #10H
+
+MOV @R0, 40H
+MOV A, @R0
+
+END
+
+
